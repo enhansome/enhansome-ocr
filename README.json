@@ -18,10 +18,10 @@
                 "language": "C++",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-26T17:22:14Z",
-                "open_issues": 486,
+                "open_issues": 489,
                 "owner": "tesseract-ocr",
                 "repo": "tesseract",
-                "stars": 77695,
+                "stars": 77704,
                 "topics": [
                   "hacktoberfest",
                   "lstm",
@@ -47,10 +47,10 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-13T00:06:56Z",
-                "open_issues": 540,
+                "open_issues": 543,
                 "owner": "JaidedAI",
                 "repo": "EasyOCR",
-                "stars": 30176,
+                "stars": 30180,
                 "topics": [
                   "cnn",
                   "crnn",
@@ -84,10 +84,10 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-27T07:38:41Z",
-                "open_issues": 16,
+                "open_issues": 18,
                 "owner": "mindee",
                 "repo": "doctr",
-                "stars": 6443,
+                "stars": 6444,
                 "topics": [
                   "deep-learning",
                   "document-parsing",
@@ -192,7 +192,7 @@
                 "open_issues": 25,
                 "owner": "mittagessen",
                 "repo": "kraken",
-                "stars": 1115,
+                "stars": 1116,
                 "topics": [
                   "alto-xml",
                   "handwritten-text-recognition",
@@ -705,7 +705,7 @@
                 "open_issues": 69,
                 "owner": "ocrmypdf",
                 "repo": "OCRmyPDF",
-                "stars": 35419,
+                "stars": 35421,
                 "topics": [
                   "image-processing",
                   "ocr",
@@ -794,10 +794,10 @@
                 "language": "C++",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-26T17:22:14Z",
-                "open_issues": 486,
+                "open_issues": 489,
                 "owner": "tesseract-ocr",
                 "repo": "tesseract",
-                "stars": 77695,
+                "stars": 77704,
                 "topics": [
                   "hacktoberfest",
                   "lstm",
@@ -889,7 +889,7 @@
                 "open_issues": 66,
                 "owner": "manisandro",
                 "repo": "gImageReader",
-                "stars": 2026,
+                "stars": 2028,
                 "topics": [
                   "c-plus-plus",
                   "gtk",
@@ -1655,7 +1655,7 @@
                     "open_issues": 32,
                     "owner": "otiai10",
                     "repo": "gosseract",
-                    "stars": 3150,
+                    "stars": 3151,
                     "topics": [
                       "go",
                       "ocr",
@@ -1934,10 +1934,10 @@
                     "language": "JavaScript",
                     "license": "Apache-2.0",
                     "last_commit": "2026-05-17T04:19:12Z",
-                    "open_issues": 66,
+                    "open_issues": 67,
                     "owner": "naptha",
                     "repo": "tesseract.js",
-                    "stars": 38859,
+                    "stars": 38868,
                     "topics": [
                       "deep-learning",
                       "javascript",
@@ -3267,7 +3267,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T00:38:11.634Z",
+    "last_updated": "2026-11-28T22:54:30.936Z",
     "original_repository_info": {
       "archived": false,
       "description": "Links to awesome OCR projects",
